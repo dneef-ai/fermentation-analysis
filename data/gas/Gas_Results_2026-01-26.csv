@@ -1,0 +1,15 @@
+Sample Name,Sample Number,Molecule 1,Concentration 1,Molecule 2,Concentration 2,H2 avg 24h,H2 stdev 24h,H2 increase %,CH4 avg 24h,CH4 stdev 24h,CH4 decrease %,Total Gas Production 24h (mL),pH,H2/TG,CH4/TG
+Blank,1,,,,,0.08,0.08,128.29,1.43,0.17,81.28,0.0,6.605,,
+TMR only,2,TMR,control,,,0.04,0.02,0.0,7.62,0.06,0.0,153.915,6.37,0.00026,0.049508
+AB01 only,3,AB01,60 mg/L,,,1.0,0.55,2754.14,0.07,0.08,99.04,56.235,6.415,0.017783,0.001245
+Rhein (25 µM) + AB01,4,Rhein,25 µM,AB01,60 mg/L,0.93,0.11,2547.14,0.0,0.0,100.0,145.205,6.41,0.006405,0.0
+Sodium anthraquinone-1-sulfonate (100 µM) + AB01,5,Sodium anthraquinone-1-sulfonate,100 µM,AB01,60 mg/L,1.48,0.14,4120.0,0.02,0.03,99.72,147.145,6.395,0.010058,0.000136
+Sodium anthraquinone-2-sulfonate (100 µM) + AB01,6,Sodium anthraquinone-2-sulfonate,100 µM,AB01,60 mg/L,1.43,0.35,3982.86,0.01,0.02,99.81,137.59,6.4,0.010393,7.3e-05
+Nicotinamide (30 µM) + AB01,7,Nicotinamide,30 µM,AB01,60 mg/L,1.43,0.26,3994.29,0.03,0.04,99.58,152.045,6.42,0.009405,0.000197
+Glutamate dehydrogenase (5 U) + AB01,8,Glutamate dehydrogenase,5 U,AB01,60 mg/L,1.37,0.15,3817.57,0.0,0.0,100.0,135.175,6.415,0.010135,0.0
+Alanine Dehydrogenase (5 U) + AB01,9,Alanine Dehydrogenase,5 U,AB01,60 mg/L,1.57,0.13,4389.43,0.04,0.01,99.45,128.625,6.43,0.012206,0.000311
+Anthrarufin (25 µM) + AB01,10,Anthrarufin,25 µM,AB01,60 mg/L,1.53,0.02,4267.0,0.61,0.78,92.05,144.165,6.435,0.010613,0.004231
+Leucine Dehydrogenase (5U) + AB01,11,Leucine Dehydrogenase,5U,AB01,60 mg/L,2.44,0.25,6873.86,1.46,2.0,80.86,150.895,6.39,0.01617,0.009676
+Purpurin (50 µM) + AB01,12,Purpurin,50 µM,AB01,60 mg/L,1.29,0.25,3577.71,0.02,0.02,99.69,142.22,6.45,0.00907,0.000141
+Methylene Blue (50 µM) + AB01,13,Methylene Blue,50 µM,AB01,60 mg/L,1.43,0.0,3997.71,0.02,0.01,99.7,142.815,6.45,0.010013,0.00014
+Safranin O (50 µM) + AB01,14,Safranin O,50 µM,AB01,60 mg/L,1.43,0.06,3971.71,0.03,0.02,99.64,143.995,6.46,0.009931,0.000208

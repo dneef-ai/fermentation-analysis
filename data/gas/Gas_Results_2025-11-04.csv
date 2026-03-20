@@ -1,0 +1,8 @@
+Sample Name,Sample Number,Molecule 1,Concentration 1,Molecule 2,Concentration 2,H2 avg 24h,H2 stdev 24h,H2 increase %,CH4 avg 24h,CH4 stdev 24h,CH4 decrease %,Total Gas Production 24h (mL),pH,H2/TG,CH4/TG
+Blank,1,,,,,0.08,0.02,17.97,1.8,0.08,81.92,70.035,,0.001142,0.025701
+TMR only,2,TMR,control,,,0.07,0.06,0.0,9.94,2.05,0.0,144.4,,0.000485,0.068837
+AB01 High,3,AB01,60 mg/L,,,7.11,0.45,10038.45,0.47,0.08,95.27,132.825,,0.053529,0.003538
+Phloroglucinol,4,Phloroglucinol,,,,0.91,0.73,1200.93,8.9,0.07,10.44,167.675,,0.005427,0.053079
+AB01 (normal) + PG,5,PG,,AB01,60 mg/L,2.27,2.79,3135.88,5.45,1.46,45.13,140.43,,0.016165,0.038809
+Nicotinamide,6,Nicotinamide,30 µM,,,0.07,0.06,3.35,10.51,0.33,-5.75,136.96,,0.000511,0.076738
+AB01 (normal) + Nicotinamide,7,Nicotinamide,30 µM,AB01,60 mg/L,0.25,0.29,251.5,8.25,1.75,17.02,131.28,,0.001904,0.062843

@@ -1,0 +1,10 @@
+Sample Name,Sample Number,Molecule 1,Concentration 1,Molecule 2,Concentration 2,H2 avg 24h,H2 stdev 24h,H2 increase %,CH4 avg 24h,CH4 stdev 24h,CH4 decrease %,Total Gas Production 24h (mL),pH,H2/TG,CH4/TG
+Blank,1,,,,,0.0,,-99.74,1.73,,69.03,71.59,7.0,0.0,0.024165
+TMR only,2,TMR,control,,,0.9,0.74,0.0,5.59,1.05,0.0,127.555,6.42,0.007056,0.043824
+AB01 High,3,AB01,60 mg/L,,,5.11,,469.01,0.21,,96.32,146.56,6.36,0.034866,0.001433
+DMSO control,4,DMSO,control,,,0.15,,-82.99,5.34,,4.31,149.61,6.4,0.001003,0.035693
+Riboflavin,5,Riboflavin,25 µM,,,0.67,0.4,-24.87,4.86,0.8,12.95,147.41,6.385,0.004545,0.032969
+Riboflavin + AB01 (normal),6,Riboflavin,25 µM,AB01,60 mg/L,3.43,0.14,282.37,1.04,1.08,81.37,130.675,6.365,0.026248,0.007959
+Anthraquinone,7,Anthraquinone,,,,1.49,0.49,65.47,2.75,0.64,50.76,143.185,6.395,0.010406,0.019206
+Anthraquinone + AB01 (normal),8,Anthraquinone,,AB01,60 mg/L,2.42,0.08,169.44,0.16,0.01,97.13,141.935,6.38,0.01705,0.001127
+AQDS,9,AQDS,100 µM,,,1.36,1.42,51.98,4.78,1.79,14.42,141.14,6.365,0.009636,0.033867

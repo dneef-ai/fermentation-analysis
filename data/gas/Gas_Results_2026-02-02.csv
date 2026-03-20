@@ -1,0 +1,14 @@
+Sample Name,Sample Number,Molecule 1,Concentration 1,Molecule 2,Concentration 2,H2 avg 24h,H2 stdev 24h,H2 increase %,CH4 avg 24h,CH4 stdev 24h,CH4 decrease %,Total Gas Production 24h (mL),pH,H2/TG,CH4/TG
+Blank,1,,,,,0.13,0.12,-74.9,2.7,0.24,75.31,3.11,6.89,0.041801,0.868167
+TMR only,2,TMR,control,,,0.53,0.71,0.0,10.92,0.03,0.0,159.5,6.385,0.003323,0.068464
+AB01 only,3,AB01,60 mg/L,,,6.45,0.15,1107.05,0.46,0.1,95.75,156.535,6.34,0.041205,0.002939
+Humic Acid (500 mg/L),4,Humic acid,500 mg/L,,,0.12,,-78.32,10.65,0.4,2.42,172.28,6.38,0.000697,0.061818
+Menadione sodium bisulfite,5,Menadione sodium bisulfite,50 µM,,,0.07,0.02,-86.79,11.48,0.89,-5.17,163.335,6.385,0.000429,0.070285
+"1,2-Naphthoquinone-4-sulfonate, sodium (NQS) (100 µM)",6,"1,2-Naphthoquinone-4-sulfonate, sodium",NQS,,,0.13,0.14,-76.14,11.25,0.62,-3.0,114.615,6.39,0.001134,0.098155
+"Disodium Anthraquinone-2,6-disulfonate (100 µM)",7,"Disodium Anthraquinone-2,6-disulfonate",100 µM,,,0.04,0.02,-92.09,11.46,0.04,-4.99,172.395,6.375,0.000232,0.066475
+FMN-Na (riboflavin-5′-phosphate) (25 µM),8,FMN-Na,riboflavin-5′-phosphate,,,0.03,0.0,-94.48,10.63,0.51,2.64,151.01,6.375,0.000199,0.070393
+DMSO,9,DMSO,control,,,0.02,0.0,-95.67,10.07,1.38,7.8,180.6,6.37,0.000111,0.055759
+Chrysophanol (25 µM),10,Chrysophanol,25 µM,,,0.03,0.0,-94.19,8.91,0.22,18.42,172.225,6.36,0.000174,0.051735
+Rhein (25 µM),11,Rhein,25 µM,,,0.03,0.01,-94.78,8.53,0.09,21.85,169.85,6.39,0.000177,0.050221
+(E)-Cinnamaldehyde (100 mg/L),12,,E,,,0.02,0.0,-95.84,8.58,0.17,21.41,175.52,6.35,0.000114,0.048883
+AB01 + (E)-Cinnamaldehyde (100 mg/L),13,AB01,60 mg/L,,E,2.03,0.02,280.07,0.25,0.05,97.68,148.75,6.345,0.013647,0.001681

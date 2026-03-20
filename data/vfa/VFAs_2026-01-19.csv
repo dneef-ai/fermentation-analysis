@@ -1,0 +1,15 @@
+Sample Name,Sample Number,Acetic Acid,Propionic Acid,Isobutyric Acid,Butyric Acid,Isovaleric Acid,Valeric Acid,Total VFAs
+Blank,1,22.32,5.44,1.61,4.69,2.15,1.71,37.92
+TMR,2,67.46,29.39,2.09,12.39,2.82,3.07,117.22
+AB01,3,37.82,23.81,1.57,9.34,1.67,2.24,76.44
+Sodium anthraquinone-1-sulfonate (100 µM) + AB01,4,52.77,35.11,2.01,12.99,2.28,3.06,108.21
+Sodium anthraquinone-2-sulfonate (100 µM) + AB01,5,53.42,34.64,1.90,13.99,2.34,3.14,109.43
+"Anthraquinone-2,6-disulfonate (100 µM) + AB01",6,54.28,37.61,2.26,13.93,2.50,3.24,113.82
+Fumarate (2 mM) + AB01,7,51.79,36.81,1.91,12.65,2.34,2.99,108.50
+"Anthraquinone-2,6-disulfonate (100 µM) + AB01 + Fumarate (2 mM)",8,54.33,37.53,1.93,13.28,2.34,3.31,112.71
+Malic dehydrogenase (5 U) + Oxalacetic Acid (5 mM) + AB01,9,57.44,37.37,1.88,14.23,2.44,3.50,116.85
+"Glutamate dehydrogenase (5 U)  + 2-Ketoglutaric acid (5 mM) + AB01",10,58.17,33.04,1.84,14.96,2.28,3.13,113.42
+Alanine Dehydrogenase (5 U) + Pyruvate (5 mM) + AB01,11,52.10,33.53,1.91,12.70,2.23,3.02,105.49
+"FMN-Na (riboflavin-5′-phosphate) (25 µM) + AB01",12,31.50,19.99,1.45,7.67,1.64,2.16,64.41
+Menadione sodium bisulfite (50 µM) + AB01,13,32.91,21.44,1.48,8.25,1.60,2.17,67.85
+Phenazine methosulfate (50 µM) + AB01,14,51.45,33.38,1.88,12.92,2.20,3.03,104.86

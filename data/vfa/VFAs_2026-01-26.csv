@@ -1,0 +1,15 @@
+Sample Name,Sample Number,Acetic Acid,Propionic Acid,Isobutyric Acid,Butyric Acid,Isovaleric Acid,Valeric Acid,Total VFAs
+TMR only,2,66.01,28.67,1.96,11.78,2.67,3.38,114.47
+Leucine Dehydrogenase (5U) + AB01,11,53.29,35.19,1.84,14.17,2.34,3.66,110.49
+Purpurin (50 µM) + AB01,12,55.76,33.75,1.99,12.57,2.43,3.40,109.90
+Glutamate dehydrogenase (5 U) + AB01,8,55.87,33.17,2.15,12.33,2.51,3.58,109.61
+AB01 only,3,55.26,32.54,2.00,12.37,2.63,3.52,108.32
+Sodium anthraquinone-1-sulfonate (100 µM) + AB01,5,55.13,32.47,1.83,12.49,2.34,3.34,107.60
+Nicotinamide (30 µM) + AB01,7,54.08,31.80,1.99,12.29,2.36,3.43,105.96
+Sodium anthraquinone-2-sulfonate (100 µM) + AB01,6,52.53,31.50,1.93,12.23,2.41,3.33,103.93
+Rhein (25 µM) + AB01,4,50.83,32.83,1.74,12.75,2.53,3.17,103.85
+Safranin O (50 µM) + AB01,14,52.30,31.38,1.91,11.80,2.53,3.42,103.35
+Methylene Blue (50 µM) + AB01,13,49.82,29.41,1.83,10.95,2.28,3.17,97.46
+Anthrarufin (25 µM) + AB01,10,46.79,27.44,1.82,11.00,2.29,2.94,92.27
+Alanine Dehydrogenase (5 U) + AB01,9,43.11,24.72,1.69,9.63,2.09,2.80,84.05
+Blank,1,21.54,5.58,1.58,4.68,1.98,2.01,37.36

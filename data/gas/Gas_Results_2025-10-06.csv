@@ -1,0 +1,16 @@
+Sample Name,Sample Number,Molecule 1,Concentration 1,Molecule 2,Concentration 2,H2 avg 24h,H2 stdev 24h,H2 increase %,CH4 avg 24h,CH4 stdev 24h,CH4 decrease %,Total Gas Production 24h (mL),pH,H2/TG,CH4/TG
+Blank,1,,,,,0.01,0.0,-82.9,1.65,0.65,83.03,,,,
+TMR Only (NEGATIVE),2,TMR,control,,,0.06,0.02,0.0,9.74,1.49,0.0,151.4666667,,0.000396,0.064305
+AB01 Only (POSITIVE),3,AB01,60 mg/L,,,4.18,3.65,7020.28,0.2,0.09,97.9,159.4,,0.026223,0.001255
+A.ruminis + AB01,4,A.ruminis,,AB01,60 mg/L,6.65,1.28,11229.43,0.39,0.61,95.97,125.5666667,,0.05296,0.003106
+W. succinogenes + AB01,5,W. succinogenes,,AB01,60 mg/L,6.97,1.63,11785.8,0.14,0.14,98.6,127.35,,0.054731,0.001099
+S. ruminis + succinate + AB01,6,S. ruminis,,succinate + AB01,60 mg/L,6.02,1.49,10153.52,0.2,0.17,97.95,116.1,,0.051852,0.001723
+S. ruminantium + fumarate + AB01,7,S. ruminantium,,fumarate + AB01,60 mg/L,0.58,0.15,894.38,0.06,0.01,99.39,154.7333333,,0.003748,0.000388
+W. succinogenes + nitrate + AB01,8,W. succinogenes,,nitrate + AB01,60 mg/L,0.48,0.6,720.74,0.02,0.01,99.76,53.9,,0.008905,0.000371
+W. succinogenes + fumarate + AB01,9,W. succinogenes,,fumarate + AB01,60 mg/L,0.52,0.34,790.06,0.06,0.04,99.34,155.05,,0.003354,0.000387
+Nitrate + AB01,10,Nitrate,,AB01,60 mg/L,0.44,0.42,657.39,0.18,0.27,98.18,76.43333333,,0.005757,0.002355
+Fumarate + AB01,11,Fumarate,40 mM,AB01,60 mg/L,0.47,0.16,704.89,0.04,0.01,99.62,161.6333333,,0.002908,0.000247
+Nitrate Only,12,Nitrate,,,,1.01,1.45,1627.61,0.4,0.37,95.92,45.26666667,,0.022312,0.008837
+Fumarate Only,13,Fumarate,40 mM,,,0.06,0.05,5.57,4.42,3.79,54.63,201.1,,0.000298,0.021979
+W. succinogenes + nitrate,14,W. succinogenes,,Nitrate,,0.3,0.45,413.13,1.52,1.75,84.43,55.8,,0.005376,0.02724
+W. succinogenes + fumarate,15,W. succinogenes,,Fumarate,40 mM,0.25,0.35,319.38,4.97,1.89,48.93,188.15,,0.001329,0.026415

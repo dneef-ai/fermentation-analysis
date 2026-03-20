@@ -1,0 +1,15 @@
+Sample Name,Sample Number,Molecule 1,Concentration 1,Molecule 2,Concentration 2,H2 avg 24h,H2 stdev 24h,H2 increase %,CH4 avg 24h,CH4 stdev 24h,CH4 decrease %,Total Gas Production 24h (mL),pH,H2/TG,CH4/TG
+Blank,1,,,,,0.25,0.09,210.94,2.33,0.36,78.5,0.0,6.84,,
+TMR,2,TMR,control,,,0.08,0.06,0.0,10.85,0.34,0.0,154.41,6.375,0.000518,0.070267
+AB01,3,AB01,60 mg/L,,,5.7,0.58,6987.94,0.49,0.01,95.46,93.37,6.34,0.061047,0.005248
+Sodium anthraquinone-1-sulfonate (100 µM) + AB01,4,Sodium anthraquinone-1-sulfonate,100 µM,AB01,60 mg/L,6.22,0.33,7628.84,0.12,0.02,98.86,139.55,6.335,0.044572,0.00086
+Sodium anthraquinone-2-sulfonate (100 µM) + AB01,5,Sodium anthraquinone-2-sulfonate,100 µM,AB01,60 mg/L,6.16,0.14,7558.73,0.06,0.09,99.42,131.21,6.32,0.046948,0.000457
+"Anthraquinone-2,6-disulfonate (100 µM) + AB01",6,"Anthraquinone-2,6-disulfonate",100 µM,AB01,60 mg/L,6.43,0.4,7897.27,0.09,0.01,99.15,123.335,6.295,0.052134,0.00073
+Fumarate (2 mM) + AB01,7,Fumarate,2 mM,AB01,60 mg/L,5.95,0.58,7293.04,0.03,0.04,99.72,141.645,6.31,0.042006,0.000212
+"Anthraquinone-2,6-disulfonate (100 µM) + AB01 + Fumarate (2 mM)",8,"Anthraquinone-2,6-disulfonate",100 µM,AB01 + Fumarate,2 mM,5.65,0.31,6928.53,0.0,0.0,100.0,135.07,6.295,0.04183,0.0
+Malic dehydrogenase (5 U) + Oxalacetic Acid (5 mM) + AB01,9,Malic dehydrogenase,5 U,Oxalacetic Acid,5 mM,4.9,2.39,5993.41,0.0,0.0,100.0,116.33,6.285,0.042122,0.0
+Glutamate dehydrogenase (5 U)  + 2-Ketoglutaric acid (5 mM) + AB01,10,Glutamate dehydrogenase,5 U,2-Ketoglutaric acid,5 mM,5.67,0.36,6951.4,0.04,0.01,99.62,134.095,6.2,0.042283,0.000298
+Alanine Dehydrogenase (5 U) + Pyruvate (5 mM) + AB01,11,Alanine Dehydrogenase,5 U,Pyruvate,5 mM,6.02,0.16,7380.98,1.85,2.51,82.97,125.99,6.225,0.047782,0.014684
+FMN-Na (riboflavin-5′-phosphate) (25 µM) + AB01,12,FMN-Na,riboflavin-5′-phosphate,AB01,60 mg/L,5.79,0.36,7097.33,0.92,1.21,91.55,130.23,6.35,0.04446,0.007064
+Menadione sodium bisulfite (50 µM) + AB01,13,Menadione sodium bisulfite,50 µM,AB01,60 mg/L,6.13,0.02,7525.05,0.08,0.05,99.3,138.14,6.33,0.044375,0.000579
+Phenazine methosulfate (50 µM) + AB01,14,Phenazine methosulfate,50 µM,AB01,60 mg/L,6.15,0.06,7543.88,0.12,0.1,98.92,127.975,6.35,0.048056,0.000938

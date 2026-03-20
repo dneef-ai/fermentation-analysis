@@ -1,0 +1,24 @@
+Sample Name,Sample Number,Acetic Acid,Propionic Acid,Isobutyric Acid,Butyric Acid,Isovaleric Acid,Valeric Acid,Total VFAs
+Blank,1,23.54,6.28,1.53,5.46,1.82,1.77,40.40
+TMR only (old),2,68.63,33.06,2.06,13.45,2.59,2.94,122.73
+AB01 only,3,57.77,38.50,1.89,15.00,2.29,3.09,118.53
+AB01 only half,4,58.47,36.52,1.88,13.96,2.35,3.58,116.76
+AB01Half + Humic Acid (500 mg/L),5,55.36,34.42,,13.11,2.07,3.17,108.13
+"AB01Half + Menadione sodium bisulfite (50 µM, 13.82 mg/L)",6,55.50,35.50,2.11,12.74,1.99,3.05,110.87
+"AB01Half + FMN-Na (riboflavin-5′-phosphate) (25 µM, 11.4 mg/L)",7,57.95,35.37,1.79,13.40,2.14,3.26,113.90
+"AB01Half + 1,2-Naphthoquinone-4-sulfonate, sodium (NQS) (100 µM, 26.02 mg/L)",8,60.54,38.12,1.89,14.30,2.41,3.22,120.48
+"AB01Half + Disodium Anthraquinone-2,6-disulfonate (100 µM, 41.23 mg/L)",9,60.91,37.24,1.84,14.38,2.37,3.53,120.28
+"AB01Half + Folic Acid (50 µM, 22.07 mg/L)",10,61.93,37.73,2.11,13.63,2.26,3.40,121.06
+"AB01Half + myo-Inositol (50 µM, 9.01 mg/L)",11,60.44,37.70,1.88,14.02,2.25,3.40,119.68
+DMSO (old),12,52.43,24.39,1.66,10.01,2.14,2.56,93.19
+AB02 (4 mg/L),13,45.14,27.40,1.69,11.20,1.83,2.60,89.85
+TMR only (BPC settings),14,68.05,33.82,1.98,12.43,2.47,3.00,121.75
+DMSO (BPC settings),15,67.57,32.86,1.89,12.55,2.62,3.08,120.57
+"AB01Half + Rhein (25 µM, 7.11 mg/L)",16,59.76,34.16,1.87,13.71,2.26,3.20,114.95
+"AB01Half + (E)-Cinnamaldehyde (41.6 µM, 5.5 mg/L)",17,58.70,36.83,1.94,14.09,2.41,3.33,117.30
+AB01Half + DMSO (BPC settings),18,50.79,31.34,1.84,11.72,2.07,3.05,100.81
+TMR only (SLU settings),19,64.77,31.64,1.85,11.93,2.45,2.99,115.63
+DMSO (SLU settings),20,60.84,29.51,1.85,11.11,2.20,2.63,108.14
+"AB01Half + 1,4-Naphthoquinone (100 µM, 15.82 mg/L)",21,42.32,26.57,1.63,9.90,1.86,2.67,84.94
+"AB01Half + Plumbagin (100 µM, 18.82 mg/L)",22,57.07,36.89,1.88,13.71,2.33,3.17,115.04
+AB01Half + DMSO (SLU settings),22,57.37,36.84,1.89,13.97,2.33,3.13,115.54

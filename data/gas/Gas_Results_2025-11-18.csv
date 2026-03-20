@@ -1,0 +1,10 @@
+Sample Name,Sample Number,Molecule 1,Concentration 1,Molecule 2,Concentration 2,H2 avg 24h,H2 stdev 24h,H2 increase %,CH4 avg 24h,CH4 stdev 24h,CH4 decrease %,Total Gas Production 24h (mL),pH,H2/TG,CH4/TG
+Blank,1,,,,,0.07,,-72.5,3.12,,66.64,143.19,6.52,0.000489,0.021789
+TMR only,2,TMR,control,,,0.25,0.28,0.0,9.34,1.0,0.0,140.54,6.44,0.001779,0.066458
+AB01 High,3,AB01,60 mg/L,,,6.99,,2721.93,0.49,,94.77,138.99,6.46,0.050291,0.003525
+Ethanol control,4,Ethanol control,,,,0.26,,3.92,8.89,,4.79,172.05,6.49,0.001511,0.051671
+Anthraquinone low + AB01,5,Anthraquinone low,,AB01,60 mg/L,4.69,0.44,1793.64,2.42,0.7,74.09,143.86,6.44,0.032601,0.016822
+Anthraquinone medium,6,Anthraquinone medium,,,,2.52,0.8,916.98,5.23,0.83,44.02,131.645,6.47,0.019142,0.039728
+Anthraquinone medium + AB01,7,Anthraquinone medium,,AB01,60 mg/L,4.66,0.23,1782.73,2.21,0.66,76.3,139.04,6.445,0.033516,0.015895
+Anthraquinone high,8,Anthraquinone high,,,,2.6,0.02,950.26,4.7,0.47,49.72,139.88,6.45,0.018587,0.0336
+Anthraquinone high + AB01,9,Anthraquinone high,,AB01,60 mg/L,4.81,0.18,1844.37,1.46,0.6,84.36,138.96,6.55,0.034614,0.010507

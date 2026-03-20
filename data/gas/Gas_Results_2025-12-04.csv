@@ -1,0 +1,11 @@
+Sample Name,Sample Number,Molecule 1,Concentration 1,Molecule 2,Concentration 2,H2 avg 24h,H2 stdev 24h,H2 increase %,CH4 avg 24h,CH4 stdev 24h,CH4 decrease %,Total Gas Production 24h (mL),pH,H2/TG,CH4/TG
+Blank,1,,,,,0.07,0.05,35.68,1.69,0.1,82.49,0.0,6.38,,
+TMR only,2,TMR,control,,,0.05,0.03,0.0,9.64,0.69,0.0,141.2366667,6.373333333,0.000354,0.068254
+AB01 High,3,AB01,60 mg/L,,,6.13,0.81,11582.35,0.42,0.31,95.68,107.0066667,6.256666667,0.057286,0.003925
+Pyruvic acid (10mM),4,Pyruvic acid,10mM,,,0.25,0.08,375.94,10.74,0.61,-11.38,162.91,6.376666667,0.001535,0.065926
+Lactate Dehydrogenase (30U),5,Lactate Dehydrogenase,30U,,,0.08,0.05,44.89,10.41,0.56,-7.95,142.49,6.26,0.000561,0.073058
+Pyruvic Acid + Lactate Dehydrogenase,6,Pyruvic acid,,Lactate Dehydrogenase,30U,0.04,0.0,-16.83,11.2,0.58,-16.17,151.5166667,6.29,0.000264,0.073919
+AB01 High + Pyruvic Acid,7,Pyruvic acid,10mM,AB01,60 mg/L,5.32,1.49,10040.0,0.57,0.17,94.12,132.45,6.39,0.040166,0.004304
+AB01 High + Lactate Dehydrogenase,8,Lactate Dehydrogenase,30U,AB01,60 mg/L,5.16,0.73,9737.4,0.61,0.88,93.71,129.47,6.293333333,0.039855,0.004712
+AB01 High + Pyruvic Acid + Lactate Dehydrogenase,9,Pyruvic Acid + Lactate Dehydrogenase,10mM + 30U,AB01,60 mg/L,6.58,0.65,12442.54,0.44,0.54,95.43,155.2166667,6.386666667,0.042392,0.002835
+3-(Dimethylamino)propanoic acid,10,3-,Dimethylamino,,,0.52,0.32,894.41,9.65,0.4,-0.13,148.12,6.855,0.003511,0.06515

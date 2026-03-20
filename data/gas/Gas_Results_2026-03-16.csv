@@ -1,0 +1,10 @@
+Name,Sample Number,H2 avg 24h,CH4 avg 24h,Total Gas Production 24h (mL)
+TMR,1,0.0545,7.9998,148.69
+AB02,2,2.0313,3.6182,144.63
+AB02 + Sodium formate 10 mM,3,3.1974,3.3359,132.41
+AB02 + Calcium folinate 10 µM,4,2.0049,3.5745,99.70
+AB02 + Vitamin B12 9 µM,5,2.0833,3.5091,140.56
+AB02 + 2-Ketoglutaric acid 5 mM,6,1.8001,3.5371,164.85
+AB02 + Oxaloacetic acid 5 mM,7,1.9956,3.4061,142.59
+AB02 + Nickel chloride 20 µM,8,2.0312,3.1855,152.77
+AB02 + Malonic acid 10 mM,9,2.0318,3.1908,152.79
